@@ -32,12 +32,12 @@ Autonomous AI agent for DevOps with self-learning capabilities. Diagnoses proble
 
 > ⚙️ Python, OpenAI/Ollama, ChromaDB, Docker, Kubernetes
 
-### [AI Cowork](https://github.com/sileade/ai-cowork)
+### AI Cowork 🔒
 Intelligent workspace for file, project, and meeting management with AI assistant. Auto-analyzes documents (invoices, contracts), transcribes meetings with timestamps, consolidates Excel files, and includes a web scraping agent. Fully local AI via Ollama.
 
 > ⚙️ TypeScript, React, Ollama, tRPC, S3
 
-### [Scoliologic Wiki](https://github.com/sileade/scoliologic-wiki)
+### Scoliologic Wiki 🔒
 Corporate knowledge base with Notion-like editor and AI-powered search. All AI features run locally via Ollama for complete data privacy. Supports hierarchical pages, semantic search, 9 AI writing tools, and Authentik OAuth2 integration.
 
 > ⚙️ TypeScript, React, TipTap, Ollama, Authentik
@@ -49,27 +49,29 @@ AI-powered balance monitoring system with multi-channel notifications. Extracts 
 
 ## 🐶 More Pet Projects
 
-### [IAT Doc AI](https://github.com/sileade/iat-doc-ai)
+> 🔒 — private repository: the description is here, the code is not public.
+
+### IAT Doc AI 🔒
 Automated IT infrastructure documentation platform. Collects data from MikroTik routers, integrates with Bitrix24/Telegram, uses local AI for ticket analysis, and populates Outline wiki. SSO via Authentik.
 
 > ⚙️ Python, MikroTik API, Ollama, Outline, Authentik
 
-### [Bitrix24 AI Assistant](https://github.com/sileade/bitrix24-ai-assistant)
+### Bitrix24 AI Assistant 🔒
 AI-powered automation for Bitrix24 using local LLMs (Ollama). Generates PHP/JavaScript code, validates code for errors and vulnerabilities, extracts CRM data. Includes 15+ modules, Web UI, CLI, and Telegram bot.
 
 > ⚙️ Python, Ollama, FastAPI, Telegram
 
-### [Barrier Control](https://github.com/sileade/barrier-control)
+### Barrier Control 🔒
 Smart barrier control system with AI Fusion Engine for threat assessment. License plate recognition (YOLOv8 + EasyOCR or OpenAI Vision), behavioral analysis, tailgating detection. Integrates with SIEM, Home Assistant, and Telegram.
 
 > ⚙️ TypeScript, YOLOv8, EasyOCR, Computer Vision
 
-### [1C AI Infrastructure](https://github.com/sileade/1c-ai-infrastructure)
+### 1C AI Infrastructure 🔒
 Complete AI-powered infrastructure for 1C development with Terraform, Ansible, Ollama, Milvus for RAG, and FastAPI microservices. Managed via Telegram bot.
 
 > ⚙️ Python, Terraform, Ansible, Ollama, Milvus
 
-### [Wishlist Telegram Bot](https://github.com/sileade/wishlist-telegram-bot)
+### Wishlist Telegram Bot 🔒
 Telegram bot for managing wishlists with marketplace parsing (Wildberries, Ozon, AliExpress, Amazon), AI-powered gift recommendations, price tracking, and holiday reminders.
 
 > ⚙️ Python, Telegram Bot API, Web Scraping, AI
@@ -79,7 +81,7 @@ Unified calendar dashboard with Apple Design, bidirectional sync (Google, Apple,
 
 > ⚙️ TypeScript, React, CalDAV, Google Calendar API
 
-### [AI Router MoE](https://github.com/sileade/ai-router-moe)
+### AI Router MoE 🔒
 Intelligent query routing to specialized AI models (Mixture of Experts). Automatically directs requests to the most suitable expert instead of using a single universal model.
 
 > ⚙️ Python, Ollama, FastAPI
@@ -88,6 +90,18 @@ Intelligent query routing to specialized AI models (Mixture of Experts). Automat
 Hugo theme with integrated CMS admin panel. EasyMDE Markdown editor, image gallery, 11 color themes, dark mode. Deploy in 30 seconds with Docker or one-click Vercel.
 
 > ⚙️ HTML, Hugo, JavaScript
+
+## 🧰 Open-source utilities
+
+| Project | What it does |
+|---|---|
+| [DevOps AI Dashboard](https://github.com/sileade/devops-ai-dashboard) | DevOps dashboard with AI automation: Docker, Kubernetes, Terraform, monitoring |
+| [AI Admin Panel](https://github.com/sileade/ai-admin-panel) | AI CMS and Telegram bot for a Hugo blog: writing, editing, images, local LLMs |
+| [Nodkeys Calendar Bot](https://github.com/sileade/nodkeys-calendar-bot) | Telegram assistant for calendar, reminders and Kindle delivery |
+| [MacUSB Flasher](https://github.com/sileade/MacUSB-Flasher) | Bootable USB drives for Windows, Linux and Raspberry Pi on macOS |
+| [macOS Auto Backup](https://github.com/sileade/macos-auto-backup) | Automatic backup of Documents and Downloads to an external drive |
+| [Termius iCloud Sync](https://github.com/sileade/termius-icloud-sync) | Two-way sync of SSH config between iCloud Drive and Termius |
+| [OpenClaw Guide](https://github.com/sileade/openclaw-guide) | Guide to a personal AI assistant on OpenClaw with local models and MCP |
 
 ## 🤝 Contact me
 
